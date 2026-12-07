@@ -3,7 +3,7 @@
  v 
 - Developed a machine learning toolkit implementing 25+ algorithms from scratch 
 - Designed a scikit-learn-inspired API for consistency and usability
-- Built a modular and extensible architecture for scalability
+- Built a modular and extensible architecture for scalability 
 - Focused on core ML concepts, mathematical foundations, and clean system design
 
 ## Features 
