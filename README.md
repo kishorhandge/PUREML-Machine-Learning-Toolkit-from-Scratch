@@ -4,7 +4,7 @@
 - Designed a scikit-learn-inspired API for consistency and usability
 - Built a modular and extensible architecture for scalability 
 - Focused on core ML concepts, mathematical foundations, and clean system design
-
+ 
 ## Features 
 
 - Supervised learning algorithms
