@@ -1,4 +1,4 @@
-# PUREML-Machine-Learning-Toolkit-from-Scratch               b
+# PUREML-Machine-Learning-Toolkit-from-Scratch               
 ## Overview                   
 - Developed a machine learning toolkit implementing 25+ algorithms from scratch 
 - Designed a scikit-learn-inspired API for consistency and usability
