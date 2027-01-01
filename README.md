@@ -16,6 +16,6 @@
 ## Architecture
 
 The project follows a modular design:
-- Each algorithm is implemented independently
+- Each algorithm is implemented independently 
 - Shared utilities for optimization and evaluation
 - Clean separation of concerns for maintainability and extensibility
