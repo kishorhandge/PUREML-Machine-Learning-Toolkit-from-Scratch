@@ -6,7 +6,7 @@
 - Focused on core ML concepts, mathematical foundations, and clean system design
  
 ## Features  
-
+ 
 - Supervised learning algorithms
 - Custom implementation of activation functions
 - Modular and reusable architecture
